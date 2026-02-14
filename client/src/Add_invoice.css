@@ -1,0 +1,144 @@
+.add-invoice-container {
+    background: #f4f6f9;
+    min-height: 100vh;
+    padding: 30px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.invoice-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-card h2 {
+    margin-bottom: 20px;
+}
+
+/* Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+}
+
+/* Items */
+.items-section {
+    margin-top: 20px;
+}
+
+.items-section h3 {
+    margin-bottom: 10px;
+}
+
+.item-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.readonly {
+    background: #f1f5f9;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    background: #ef4444;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Summary */
+.summary-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gst-box {
+    width: 200px;
+}
+
+.total-box {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 220px;
+}
+
+.total-box h3 {
+    margin-top: 8px;
+    color: #2563eb;
+}
+
+/* Submit */
+.submit-btn {
+    margin-top: 20px;
+    background: #16a34a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+.item-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #000000;
+}
